@@ -2,6 +2,8 @@
 
 My lab phase project "Task Management Application", built with the MERN stack (MongoDB, Express, React, Node.js). Each user has a private list of tasks with a deadline, a priority and a status.
 
+**Live app:** https://task-management-app-chi-navy.vercel.app
+
 ![My tasks](docs/tasks.jpg)
 
 ## What you can do
